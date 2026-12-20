@@ -1,0 +1,21 @@
+TELÉFONO · SIMULADOR OFFLINE
+
+Archivos:
+- index.html
+- manifest.webmanifest
+- sw.js
+- icon.png
+
+PUBLICAR EN GITHUB PAGES
+1. Descomprime el ZIP.
+2. Sube los cuatro archivos a la raíz del repositorio (no dentro de otra carpeta).
+3. En GitHub: Settings > Pages > Deploy from a branch > main > /(root) > Save.
+4. Abre la URL HTTPS publicada en Safari en el iPhone.
+5. Espera a que cargue una vez con internet.
+6. En Safari: Compartir > Añadir a pantalla de inicio.
+
+USO SIN INTERNET
+La primera visita necesita internet para descargar y guardar los archivos. Después de que el service worker termine de instalarse, abre el icono desde la pantalla de inicio y el simulador podrá cargar sin conexión.
+
+IMPORTANTE
+Es un simulador visual. Los IMEI/ICCID incluidos son datos de ejemplo, no se leen del hardware del iPhone y no sirven para verificar el dispositivo. El botón verde no realiza llamadas reales.

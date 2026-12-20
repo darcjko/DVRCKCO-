@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Teléfono · Simulador",
+  "short_name": "Teléfono",
+  "description": "Simulador visual de teclado telefónico para uso sin conexión.",
+  "lang": "es-MX",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
